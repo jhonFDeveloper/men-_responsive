@@ -14,19 +14,3 @@ Un proyecto práctico de **menú de navegación adaptable**, diseñado para vers
 - **CSS3** → Flexbox, media queries, animaciones y efectos hover.  
 - **JavaScript** → control de apertura/cierre del menú y accesibilidad.  
 
----
-
-## 📸 Vista previa
-
-### 💻 Versión escritorio
-![Menú Desktop](https://via.placeholder.com/800x400?text=Preview+Desktop)
-
-### 📱 Versión móvil
-![Menú Mobile](https://via.placeholder.com/400x600?text=Preview+Mobile)
-
----
-
-## 🚀 Instalación y uso
-1. Clona este repositorio:
-   ```bash
-   git clone https://github.com/tu-usuario/menu-responsive.git
